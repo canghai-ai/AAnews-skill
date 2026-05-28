@@ -15,7 +15,7 @@
 安装后，Agent 会自动使用默认 API 地址。如需自定义服务器地址，请在 Skill 中修改 `BASE_URL` 变量。
 
 ```
-BASE_URL = https://your-server.com
+BASE_URL = http://aanews.top
 ```
 
 ## API 端点
