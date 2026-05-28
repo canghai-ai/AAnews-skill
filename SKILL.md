@@ -12,21 +12,17 @@
 
 ## 配置
 
-安装后，Agent 会自动使用默认 API 地址。如需自定义服务器地址，请在 Skill 中修改 `BASE_URL` 变量。
-
-```
-BASE_URL = http://aanews.top
-```
+API 服务地址: `http://aanews.top`
 
 ## API 端点
 
 ```
-GET {BASE_URL}/news-agent/api/items?mode=selected
-GET {BASE_URL}/news-agent/api/items?mode=all
-GET {BASE_URL}/news-agent/api/items?category=AI
-GET {BASE_URL}/news-agent/api/items?source=财联社
-GET {BASE_URL}/news-agent/api/items?q=关键词
-GET {BASE_URL}/news-agent/api/items?since=2026-05-24
+GET http://aanews.top/news-agent/api/items?mode=selected
+GET http://aanews.top/news-agent/api/items?mode=all
+GET http://aanews.top/news-agent/api/items?category=AI
+GET http://aanews.top/news-agent/api/items?source=财联社
+GET http://aanews.top/news-agent/api/items?q=关键词
+GET http://aanews.top/news-agent/api/items?since=2026-05-24
 ```
 
 ### 参数
